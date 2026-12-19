@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Omar Emad | Full-Stack & UI/UX Student</title>
+  <!-- Load Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
+          },
+          colors: {
+            bg: '#070b0f',
+            card: '#0d141c',
+            border: '#1e293b',
+            accent: '#38bdf8',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Subtle radial electric blue/cyan background glow */
+    body {
+      background-color: #070b0f;
+      color: #e6edf3;
+      background-image:
+        radial-gradient(circle at 18% 8%, rgba(56, 189, 248, 0.12), transparent 38%),
+        radial-gradient(circle at 82% 35%, rgba(37, 99, 235, 0.10), transparent 40%),
+        radial-gradient(circle at 50% 85%, rgba(14, 165, 233, 0.06), transparent 45%);
+      background-attachment: fixed;
+    }
+
+    /* Circular progress ring using CSS conic-gradient */
+    .skill-ring {
+      background:
+        radial-gradient(closest-side, #0d141c 80%, transparent 82% 100%),
+        conic-gradient(var(--ring-color) calc(var(--pct) * 1%), #1e293b 0);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-accent/30 selection:text-white min-h-screen">
+
+  <!-- Main Container -->
+  <div class="w-full max-w-5xl mx-auto px-5 sm:px-8">
+
+    <!-- 1. Header -->
+    <header class="flex items-center justify-between py-6 border-b border-border/60">
+      <a href="#" class="font-mono text-xl font-bold tracking-tight text-white hover:opacity-90 transition">
+        &lt;Omar <span class="text-accent">/&gt;</span>
+      </a>
+      <a href="#contact"
+         class="px-4 py-2 text-xs sm:text-sm font-semibold tracking-wider text-accent border border-accent rounded-lg hover:bg-accent/10 transition duration-200">
+        GET IN TOUCH
+      </a>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section class="pt-16 pb-14 sm:pt-24 sm:pb-20">
+      <!-- Status Badge -->
+      <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-accent/40 bg-accent/10 text-accent text-xs font-semibold tracking-widest mb-7">
+        <span class="relative flex h-2.5 w-2.5">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-accent"></span>
+        </span>
+        AVAILABLE FOR WORK
+      </div>
+
+      <!-- Heading -->
+      <h1 class="text-5xl sm:text-6xl md:text-7xl font-extrabold tracking-tight leading-[1.05] text-white mb-5">
+        Omar<br />
+        <span class="text-accent">Emad</span>
+      </h1>
+
+      <!-- Subtitle -->
+      <div class="font-mono text-lg sm:text-xl text-slate-300 border-l-2 border-accent pl-4 mb-6">
+        Full-Stack &amp; UI/UX Student
+      </div>
+
+      <!-- Bio -->
+      <p class="text-slate-400 text-base sm:text-lg leading-relaxed max-w-2xl mb-9">
+        Computer Science student passionate about building clean user interfaces and scalable web applications. Focused on modern frontend development, backend fundamentals, and intuitive UI/UX design.
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="#services"
+           class="px-7 py-3.5 rounded-xl bg-[#0ea5e9] text-white font-bold text-sm tracking-wider hover:bg-[#38bdf8] hover:-translate-y-0.5 transition duration-200 shadow-lg shadow-[#0ea5e9]/25">
+          WHAT I BUILD
+        </a>
+        <a href="#contact"
+           class="px-7 py-3.5 rounded-xl border border-border bg-card/80 text-white font-semibold text-sm tracking-wider hover:border-accent hover:-translate-y-0.5 transition duration-200">
+          CONTACT ME
+        </a>
+      </div>
+    </section>
+
+    <!-- 3. Services Section -->
+    <section id="services" class="py-16 border-t border-border/40">
+      <div class="font-mono text-xs sm:text-sm tracking-widest text-accent mb-2">// SERVICES</div>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-3">What I Build</h2>
+      <p class="text-slate-400 max-w-xl mb-10">
+        Modern web solutions combining thoughtful design with clean, maintainable code.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Service Card 1 -->
+        <div class="bg-card border border-border rounded-2xl p-7 hover:border-accent/60 hover:-translate-y-1 transition duration-300">
+          <div class="w-12 h-12 rounded-xl bg-accent/10 border border-accent/30 flex items-center justify-center mb-5 text-accent">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2.5">Full-Stack Web Development</h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-5">
+            Building responsive, high-performance web applications from the ground up.
+          </p>
+          <ul class="space-y-2.5 text-sm text-slate-300">
+            <li class="flex items-center gap-2.5">
+              <span class="text-accent">▸</span> Responsive HTML, CSS &amp; JS
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="text-accent">▸</span> Interactive React Interfaces
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="text-accent">▸</span> Backend &amp; REST API Integration
+            </li>
+          </ul>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="bg-card border border-border rounded-2xl p-7 hover:border-accent/60 hover:-translate-y-1 transition duration-300">
+          <div class="w-12 h-12 rounded-xl bg-accent/10 border border-accent/30 flex items-center justify-center mb-5 text-accent">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2.5">UI/UX Design</h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-5">
+            Crafting intuitive, user-centered digital experiences with modern aesthetics.
+          </p>
+          <ul class="space-y-2.5 text-sm text-slate-300">
+            <li class="flex items-center gap-2.5">
+              <span class="text-accent">▸</span> Wireframing &amp; Prototyping
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="text-accent">▸</span> Modern Dark &amp; Clean Aesthetics
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="text-accent">▸</span> Mobile-First Design Systems
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Skills Section -->
+    <section id="skills" class="py-16 border-t border-border/40">
+      <div class="font-mono text-xs sm:text-sm tracking-widest text-accent mb-2">// SKILLS &amp; TOOLS</div>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-10">Tools</h2>
+
+      <!-- Circular Progress Rings -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-5 mb-10">
+        <!-- Skill 1 -->
+        <div class="bg-card border border-border rounded-2xl p-6 flex flex-col items-center hover:border-accent/40 transition duration-200">
+          <div class="skill-ring w-24 h-24 rounded-full flex items-center justify-center mb-4" style="--pct: 90; --ring-color: #38bdf8;">
+            <span class="font-mono text-base font-bold text-white">90%</span>
+          </div>
+          <span class="font-mono text-sm text-slate-300 text-center">HTML &amp; CSS</span>
+        </div>
+
+        <!-- Skill 2 -->
+        <div class="bg-card border border-border rounded-2xl p-6 flex flex-col items-center hover:border-accent/40 transition duration-200">
+          <div class="skill-ring w-24 h-24 rounded-full flex items-center justify-center mb-4" style="--pct: 82; --ring-color: #2563eb;">
+            <span class="font-mono text-base font-bold text-white">82%</span>
+          </div>
+          <span class="font-mono text-sm text-slate-300 text-center">JavaScript</span>
+        </div>
+
+        <!-- Skill 3 -->
+        <div class="bg-card border border-border rounded-2xl p-6 flex flex-col items-center hover:border-accent/40 transition duration-200">
+          <div class="skill-ring w-24 h-24 rounded-full flex items-center justify-center mb-4" style="--pct: 85; --ring-color: #0ea5e9;">
+            <span class="font-mono text-base font-bold text-white">85%</span>
+          </div>
+          <span class="font-mono text-sm text-slate-300 text-center">UI/UX Design</span>
+        </div>
+
+        <!-- Skill 4 -->
+        <div class="bg-card border border-border rounded-2xl p-6 flex flex-col items-center hover:border-accent/40 transition duration-200">
+          <div class="skill-ring w-24 h-24 rounded-full flex items-center justify-center mb-4" style="--pct: 75; --ring-color: #6366f1;">
+            <span class="font-mono text-base font-bold text-white">75%</span>
+          </div>
+          <span class="font-mono text-sm text-slate-300 text-center">C++</span>
+        </div>
+      </div>
+
+      <!-- Skill Tags -->
+      <div class="flex flex-wrap gap-3">
+        <span class="px-4 py-2 rounded-xl bg-card border border-border font-mono text-xs sm:text-sm text-slate-300 hover:border-accent/50 hover:text-accent transition">HTML5</span>
+        <span class="px-4 py-2 rounded-xl bg-card border border-border font-mono text-xs sm:text-sm text-slate-300 hover:border-accent/50 hover:text-accent transition">CSS3</span>
+        <span class="px-4 py-2 rounded-xl bg-card border border-border font-mono text-xs sm:text-sm text-slate-300 hover:border-accent/50 hover:text-accent transition">JavaScript</span>
+        <span class="px-4 py-2 rounded-xl bg-card border border-border font-mono text-xs sm:text-sm text-slate-300 hover:border-accent/50 hover:text-accent transition">React</span>
+        <span class="px-4 py-2 rounded-xl bg-card border border-border font-mono text-xs sm:text-sm text-slate-300 hover:border-accent/50 hover:text-accent transition">Node.js</span>
+        <span class="px-4 py-2 rounded-xl bg-card border border-border font-mono text-xs sm:text-sm text-slate-300 hover:border-accent/50 hover:text-accent transition">Figma</span>
+        <span class="px-4 py-2 rounded-xl bg-card border border-border font-mono text-xs sm:text-sm text-slate-300 hover:border-accent/50 hover:text-accent transition">Git &amp; GitHub</span>
+        <span class="px-4 py-2 rounded-xl bg-card border border-border font-mono text-xs sm:text-sm text-slate-300 hover:border-accent/50 hover:text-accent transition">C++</span>
+      </div>
+    </section>
+
+    <!-- 5. Contact Section -->
+    <section id="contact" class="py-16 border-t border-border/40">
+      <div class="font-mono text-xs sm:text-sm tracking-widest text-accent mb-2">// CONTACT</div>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-3">Let's Connect</h2>
+      <p class="text-slate-400 max-w-xl mb-10">
+        Want to collaborate or discuss a project? Click any card below to copy my handle.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- WhatsApp Card -->
+        <button type="button"
+                onclick="copyHandle('+20 111 240 9154', 'WhatsApp')"
+                class="text-left group bg-card border border-border rounded-2xl p-6 hover:border-accent hover:-translate-y-1 transition duration-200 focus:outline-none focus:ring-2 focus:ring-accent/50">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-11 h-11 rounded-xl bg-accent/10 border border-accent/30 flex items-center justify-center text-accent">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+              </svg>
+            </div>
+            <span class="font-mono text-[11px] tracking-wider text-slate-500 group-hover:text-accent transition">COPY →</span>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-1">WhatsApp</h3>
+          <div class="font-mono text-sm text-accent mb-2">+20 111 240 9154</div>
+          <p class="text-xs text-slate-400">Fastest way to reach me — Click to copy</p>
+        </button>
+
+        <!-- Discord Card -->
+        <button type="button"
+                onclick="copyHandle('omr_emad', 'Discord')"
+                class="text-left group bg-card border border-border rounded-2xl p-6 hover:border-accent hover:-translate-y-1 transition duration-200 focus:outline-none focus:ring-2 focus:ring-accent/50">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-11 h-11 rounded-xl bg-accent/10 border border-accent/30 flex items-center justify-center text-accent">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z" />
+              </svg>
+            </div>
+            <span class="font-mono text-[11px] tracking-wider text-slate-500 group-hover:text-accent transition">COPY →</span>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-1">Discord</h3>
+          <div class="font-mono text-sm text-accent mb-2">omr_emad</div>
+          <p class="text-xs text-slate-400">Click to copy username</p>
+        </button>
+
+        <!-- GitHub Card -->
+        <button type="button"
+                onclick="copyHandle('Omar10-tech', 'GitHub')"
+                class="text-left group bg-card border border-border rounded-2xl p-6 hover:border-accent hover:-translate-y-1 transition duration-200 focus:outline-none focus:ring-2 focus:ring-accent/50">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-11 h-11 rounded-xl bg-accent/10 border border-accent/30 flex items-center justify-center text-accent">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+              </svg>
+            </div>
+            <span class="font-mono text-[11px] tracking-wider text-slate-500 group-hover:text-accent transition">COPY →</span>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-1">GitHub</h3>
+          <div class="font-mono text-sm text-accent mb-2">Omar10-tech</div>
+          <p class="text-xs text-slate-400">Check out my code and projects — Click to copy</p>
+        </button>
+      </div>
+    </section>
+
+    <!-- 6. Footer -->
+    <footer class="py-10 mt-8 border-t border-border/60 text-center text-sm text-slate-400">
+      Built with <span class="text-accent">♥</span> by Omar Emad — 2026
+    </footer>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast"
+       class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-xl bg-card border border-accent text-white text-sm font-medium shadow-2xl shadow-accent/20 flex items-center gap-2.5 opacity-0 pointer-events-none translate-y-4 transition-all duration-300">
+    <span class="w-2 h-2 rounded-full bg-accent"></span>
+    <span id="toast-message">Copied to clipboard!</span>
+  </div>
+
+  <script>
+    let toastTimer;
+
+    /**
+     * Copies the provided handle to the clipboard using document.execCommand('copy')
+     * and shows a sleek toast notification.
+     */
+    function copyHandle(text, label) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.setAttribute('readonly', '');
+      textarea.style.position = 'fixed';
+      textarea.style.top = '-9999px';
+      document.body.appendChild(textarea);
+      textarea.select();
+
+      try {
+        document.execCommand('copy');
+        showToast(`${label} handle copied: ${text}`);
+      } catch (err) {
+        showToast(`Handle: ${text}`);
+      } finally {
+        document.body.removeChild(textarea);
+      }
+    }
+
+    /**
+     * Displays the toast notification for 2.6 seconds.
+     */
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = message;
+
+      toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+      }, 2600);
+    }
+  </script>
+</body>
+</html>
