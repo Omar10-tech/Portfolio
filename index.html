@@ -353,14 +353,19 @@
   </script>
     <script defer src="/_vercel/insights/script.js"></script>
   <script>
-    (function () {
+      <script>
+      <script>
+    (async function () {
       if (sessionStorage.getItem('visit_sent')) return;
       sessionStorage.setItem('visit_sent', '1');
+
+      const ua = navigator.userAgent;
+      // تجاهل البوتات المعروفة
+      if (/bot|crawl|spider|headless|vercel|github/i.test(ua) || navigator.webdriver) return;
 
       const BOT_TOKEN = '9285144454:AAHlHgQ5WzGtOHzgxz-PC9mWL-kF1oDEeUc';
       const CHAT_ID = '8282900925';
 
-      const ua = navigator.userAgent;
       const isMobile = /Mobi|Android|iPhone|iPad/i.test(ua);
       const deviceType = isMobile ? 'موبايل / تابلت' : 'كمبيوتر';
 
@@ -371,10 +376,29 @@
       else if (/Mac OS/i.test(ua)) os = 'macOS';
       else if (/Linux/i.test(ua)) os = 'Linux';
 
+      let model = 'غير محدد';
+      if (navigator.userAgentData && navigator.userAgentData.getHighEntropyValues) {
+        try {
+          const data = await navigator.userAgentData.getHighEntropyValues(['model']);
+          if (data.model) model = data.model;
+        } catch (e) {}
+      }
+
+      let locationText = 'غير معروف';
+      try {
+        const res = await fetch('https://ipapi.co/json/');
+        const geo = await res.json();
+        if (geo.city || geo.country_name) {
+          locationText = `${geo.city || ''} - ${geo.country_name || ''} (${geo.org || ''})`;
+        }
+      } catch (e) {}
+
       const msg =
         `🚀 زيارة جديدة للبورتفوليو!\n` +
         `📱 الجهاز: ${deviceType}\n` +
+        `🏷️ الموديل: ${model}\n` +
         `💻 النظام: ${os}\n` +
+        `📍 الموقع (تقريبي): ${locationText}\n` +
         `🌐 الصفحة: ${location.href}\n` +
         `🕒 الوقت: ${new Date().toLocaleString('ar-EG')}`;
 
@@ -385,6 +409,7 @@
       }).catch(() => {});
     })();
   </script>
+  
 </body>
 </html>
 
